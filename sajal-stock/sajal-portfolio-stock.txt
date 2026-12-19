@@ -55,7 +55,15 @@ Uno Minda
 Lumax Industries
 Pricol/FIEM 
 Sharda Motor
-
+Rank	Company	FY26 Capex (₹ Cr)	FY26 Sales (₹ Cr)	Capex / Sales Ratio	Quality & Balance Sheet Context
+1	Ramkrishna Forgings	₹923.7 Cr	₹4,238.1 Cr	21.80%	Aggressive capex (casting, cold forging, Rail Wheels JV); elevated net leverage (~4.6x incl. LC acceptances).
+2	Craftsman Automation	₹1,188.0 Cr	₹8,069.3 Cr	14.72%	Kothavadi stationary engine & Bhiwadi/Hosur wheel plants live; ~20% pre-tax ROCE hurdle rate.
+3	Sansera Engineering	₹509.7 Cr	₹3,497.9 Cr	14.57%	Highest margin profile (~18.1% EBITDA); Pantnagar & Bengaluru ADS/semicon capex scaling to ₹800 Cr in FY27.
+4	ASK Automotive	₹484.0 Cr	₹4,196.0 Cr	11.53%	~25.4% ROCE; Karoli & Bengaluru plants live; 90% of capex is growth-oriented (only ₹40–50 Cr maintenance).
+5	Endurance Technologies	₹1,295.8 Cr	₹14,595.9 Cr	8.88%	Largest absolute rupee capex; net cash balance sheet (₹436 Cr); Shendra & Pune battery plants live.
+6	SJS Enterprises	₹82.2 Cr	₹955.1 Cr	8.61%	Highest EBITDA margin (~30%+) & debt-free; asset-light model (~3x asset turns) makes even ~8.6% capex transformative.
+7	Pricol	~₹275.0 Cr	₹3,963.9 Cr	6.94%	~24.4% ROCE; deploying ₹250–300 Cr/yr into polymer (P3L) & disc brake plants.
+8	Sharda Motor Industries	~₹100.0 Cr	₹3,396.8 Cr	2.94%	~39% ROCE & debt-free; low ratio reflects high pass-through revenue base and asset-light assembly.
 
 
 
