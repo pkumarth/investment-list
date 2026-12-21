@@ -1,4 +1,4 @@
-Indian branded-generic pharma companies with >70% revenue from non-regulated markets, grouped by operating model:
+A. Indian branded-generic pharma companies with >70% revenue from non-regulated markets, grouped by operating model:
 
 1. India-Dominant Branded Houses (80–95%+ India + Emerging Markets)
 
@@ -44,6 +44,32 @@ Indian branded-generic pharma companies with >70% revenue from non-regulated mar
 4. Marksans
 5. Innova Captab
 6. Indo-Swft
+
+
+B. Indian pharma companies generating roughly 40–60% of revenue from regulated markets (US, Europe, UK, Australia, Canada , Japan)
+
+1. Balanced Domestic Branded + US/EU Generics Majors (~40–55% Regulated)
+Lupin
+Zydus
+Glenmark
+Cipla
+Alembic
+
+2. Specialty & Complex-Generics Hybrids (~45–55% Regulated)
+Sun
+Natco
+Wockhardt
+
+3. Regulated-Focused Formulators with Scaled Ex-US / Emerging-Market Arms (~50–60% Regulated)
+Stride 
+Intaas
+
+4.  Pure regulated exporters , sit well above the 50% mark and do not operate domestic branded-generic franchises
+Aurobindo Pharma [~75%+ US/EU], 
+Marksans Pharma [~85%+ US/UK/Australia OTC], 
+Unichem Laboratories [~80%+ US/EU] 
+Supriya
+
 
 
 
