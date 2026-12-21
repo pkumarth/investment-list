@@ -1,0 +1,42 @@
+Indian branded-generic pharma companies with >70% revenue from non-regulated markets, grouped by operating model:
+
+1. India-Dominant Branded Houses (80–95%+ India + Emerging Markets)
+
+1. Mankind Pharma
+2. Eris Lifesciences
+3. Torrent Pharmaceuticals
+4. Alkem Laboratories
+5. Abbott India
+6. GlaxoSmithKline Pharmaceuticals
+7. Pfizer
+8. Sanofi India
+9. Sanofi Consumer Healthcare India
+10. Procter & Gamble Health
+11. Corona Remedies
+12. FDC Limited
+13. RPG Life Sciences
+14. Medley Pharmaceuticals (Unlisted)
+15. Macleods Pharmaceuticals (Unlisted)
+16. Aristo Pharmaceuticals (Unlisted)
+17. Zuventus Healthcare (Unlisted)
+18. Wallace Pharmaceuticals (Unlisted)
+
+2. Emerging-Market Branded Export Specialists (70–90% Asia, Africa, CIS, LATAM + India)
+
+1. Ajanta Pharma
+2. Caplin Point Laboratories
+3. Bliss GVS Pharma
+4. Lincoln Pharmaceuticals
+5. Balaxi Pharmaceuticals
+6. Zim Laboratories
+7. Gufic Biosciences
+8. Syncom Formulations
+
+3. Hybrid Domestic + Semi-Regulated Formulators (~70–75% Non-Regulated)
+
+1. Ipca Laboratories
+2. Emcure Pharmaceuticals
+3. Indoco Remedies
+4. J.B. Chemicals & Pharmaceuticals
+Would you like me to filter this down to listed Indian companies under ₹50,000 crore market cap or add ROCE, receivable days, and P/E ratios next to each name?
+Try without personalization
