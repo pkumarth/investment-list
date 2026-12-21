@@ -1,3 +1,15 @@
+#	Archetype	Listed Companies	Fair EV/EBITDA	Fair P/S	Fair P/B	Core Valuation Driver
+1	Domestic / EM Branded Generics (>70% India, Asia, Africa, CIS, LATAM)	Mankind Pharma, Eris Lifesciences, Torrent Pharma, Alkem Labs, Ajanta Pharma, Caplin Point, Abbott India, GSK Pharma, Pfizer, Sanofi India, JB Chemicals, Ipca Labs, Emcure, RPG Life Sciences, FDC, Jagsonpal, Indoco Remedies, Bliss GVS, Lincoln Pharma, Balaxi Pharma	18x – 26x	4.0x – 6.5x	5.0x – 9.0x	Asset-light cash flow (25–35%+ ROCE), 70–80% gross margins, sticky prescriptions, low capex
+2	Balanced / US-EU Regulated Generics (~40–75% US/EU + Domestic/EM)	Sun Pharma, Cipla, Lupin, Zydus Lifesciences, Glenmark Pharma, Aurobindo Pharma, Alembic Pharma, Strides Pharma, Natco Pharma, Marksans Pharma, Unichem Labs	10x – 15x	1.8x – 3.0x	2.2x – 4.0x	US price erosion, high R&D spend (6–9% of sales), and USFDA inspection risks cap multiples
+3	Commodity Bulk APIs & Volume Formulations	Granules India, Laurus Labs, IOL Chemicals (IOLCP), Solara Active Pharma, Supriya Lifescience, Aarti Pharmalabs, Nectar Lifesciences, SMS Pharma, Kopran, Bajaj Healthcare, Morepen Labs, Wanbury	8x – 12x	1.0x – 1.8x	1.5x – 2.5x	Low pricing power, 100–150+ working-capital days, high maintenance capex, cyclical API spreads
+4	Innovator CRAMS / CDMO (Patented & clinical-stage global Big Pharma)	Divi's Laboratories, Syngene International, Sai Life Sciences, Anthem Biosciences, Cohance Lifesciences, Piramal Pharma, Jubilant Pharmova	20x – 30x	5.0x – 8.0x	4.5x – 7.5x	FDA-locked switching costs, 25–35% EBITDA margins, multi-year patent exclusivity visibility
+5	Domestic Formulation CMO / White-Label	Akums Drugs & Pharmaceuticals, Windlas Biotech, Innova Captab, Syncom Formulations	13x – 18x	1.2x – 2.2x	2.5x – 4.0x	Cost-plus conversion model with lower EBITDA margins (11–15%), offset by high asset turns
+6	Specialty, Fermentation & Complex APIs	Neuland Laboratories, Concord Biotech, Alivus Life Sciences, Acutaas Chemicals (Ami Organics), Hikal, Gland Pharma, Gufic Biosciences, Zim Labs	15x – 22x	3.0x – 5.0x	3.5x – 6.0x	Complex chemistry/fermentation limits global rivals to 2–4 players; 22–30% EBITDA margins
+7	Biologics, Biosimilars & Vaccines	Biocon, Panacea Biotec, Shilpa Medicare	12x – 17x	2.0x – 3.5x	1.8x – 3.0x	Heavy upfront bioreactor capex and clinical trial costs depress near-term ROCE
+8	Novel Drug Discovery / NCE R&D	Wockhardt, SPARC (Sun Pharma Advanced Research), Suven Life Sciences	N/A (rNPV)	3.0x – 6.0x+	1.5x – 3.5x	Pre-revenue R&D burn makes EV/EBITDA irrelevant; valued on risk-adjusted NPV of trials
+
+
+
 A. Indian branded-generic pharma companies with >70% revenue from non-regulated markets, grouped by operating model:
 
 1. India-Dominant Branded Houses (80–95%+ India + Emerging Markets)
