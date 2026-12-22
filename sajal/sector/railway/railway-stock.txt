@@ -61,3 +61,67 @@ Component manufacturers supplying critical heavy-engineering parts—such as for
 • Elgi Equipments. Manufactures air compressors and braking-system air supply units for locomotives and metro trains.
 • TD Power Systems. Produces AC generators and specialized traction motors for diesel-electric and hybrid locomotives.
 • Bearings & Precision Ancillaries (SKF India, Schaeffler India, Timken India). Major suppliers of tapered roller bearings and axle-box housings for freight wagons and passenger coaches
+
+
+Here are the Indian listed railway and ancillary companies grouped purely by category:
+
+1. Core Railway PSUs (Finance, Services, Logistics & Telecom)
+
+• Indian Railway Finance Corporation (IRFC)
+• Indian Railway Catering and Tourism Corporation (IRCTC)
+• Container Corporation of India (CONCOR)
+• RailTel Corporation of India
+
+2. Rolling Stock Manufacturers (Wagons, Coaches, Locomotives & Metros)
+
+• BEML
+• Titagarh Rail Systems
+• Jupiter Wagons
+• Texmaco Rail & Engineering
+• Oriental Rail Infrastructure
+
+3. Signalling, Safety & Kavach Ecosystem
+
+• Kernex Microsystems (India)
+• HBL Engineering
+• Quadrant Future Tek
+• Concord Control Systems
+• Siemens
+• ABB India
+• Alstom Transport India (Unlisted subsidiary; parent Alstom SA listed globally)
+• Medha Servo Drives (Unlisted)
+
+4. Railway EPC, Electrification & Track Infrastructure
+
+• Rail Vikas Nigam Limited (RVNL)
+• Ircon International
+• RITES
+• GPT Infraprojects
+• BCPL Railway Infrastructure
+• K&R Rail Engineering
+• KEC International
+• Kalpataru Projects International
+• Larsen & Toubro (L&T)
+• Texmaco Infrastructure & Holdings
+• Ashoka Buildcon
+
+5. Mechanical, Electrical & Forging Ancillaries
+
+• Ramkrishna Forgings
+• Frontier Springs
+• Bharat Heavy Electricals Limited (BHEL)
+• CG Power and Industrial Solutions
+• Apar Industries
+• Elgi Equipments
+• TD Power Systems
+• SKF India
+• Schaeffler India
+• Timken India
+• Hind Rectifiers
+• Stone India
+• Autolite (India)
+• Escorts Kubota (Railway equipment division)
+• Cummins India
+
+
+
