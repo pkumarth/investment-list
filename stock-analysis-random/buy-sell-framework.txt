@@ -1,0 +1,14 @@
+SIMBHA(kumar saurabh): Scientific Investing
+-------------------------------------------
+1. Looking at relative strength view of company analysis page:
+Relative strength improved after long time ,Our proprietary RS Score on 1-10 with 1 being best n 10 worst, anything at 4 or below becomes intersting . 
+2. Looking at valuation view of company analysis page .Stock trading at some discount to historic multiples whatever valuation metric we look at
+P/E,P/S,P/B,EV/EBITDA ,OCF/EBOTRDA , EV/OCF ,MCAP/EBITDA ,Gross Margin ,EBITDA/PER TON etc
+3. Looking at fundamental earnings view of company analysis page
+Stock continues to execute impressive sales and profit growth whether we look at TTM sales, TTM PAT, YoY Sales, YoY PAY growth with more than 20% growth
+4. Looking at P&L dashboard view of company analysis page
+Impressive growth execution over the years driving impressive sales, PAT and EPS growth
+5. Looking at insider data page of company analysis 
+Promoters have been adding whenever market created lows in last 2 years
+6. Looking at future valuation simulation view of company analysis page 
+Management has been guiding for more than 15% sales growth and more than 20% PAR growth , building conservative tonaggresive estimate , a fair scenario of 20% returns looks possible over next 3 years with 15% sales growth and 22x exit PE
