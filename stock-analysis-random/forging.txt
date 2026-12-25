@@ -1,0 +1,41 @@
+A. Happy Forgings Ltd – Listing vs Peak vs Current Valuation
+============================================================
+
+At listing (December 2023):
+- IPO price: Rs 850
+- Listing-day closing price: Rs 1,000
+- Market cap: ~Rs 9,420 Cr
+- P/E: ~43x
+- EV/EBITDA: ~28x
+
+At peak (September 2026):
+
+- Peak price: ~Rs 2,470
+- Market cap: ~Rs 23,280 Cr
+- P/E: ~65-66x
+- EV/EBITDA: ~42–45x
+
+Current (November 2026):
+
+- Share price: Rs 1,801
+- Market cap: ~Rs 16,970 Cr
+- P/E: ~48x
+- EV/EBITDA: ~30–32x
+
+What drove the rally? let's break the numbers from other perspective ..
+
+From approximately Rs 894 in September 2025 to Rs 1,801 in November 2026, the stock almost doubled, delivering roughly 2x returns.
+
+However, trailing EPS increased from approximately Rs 28.57 to Rs 37.20, or around 1.3x.
+
+The P/E multiple expanded from approximately 31x to 48x.
+
+Roughly two-thirds of the logarithmic stock return came from multiple expansion rather than earnings growth.
+
+The stock nearly doubled while earnings grew by around 30%. The P/E expanded by more than 50%.
+
+At its peak, the stock commanded approximately 71x earnings, compared with 43x at listing.
+
+The current valuation has moderated to around 48x earnings, against a peak of 71x.
+
+The numbers tell an interesting story about the relationship between business performance, earnings growth and the price the market was willing to pay for that growth...
