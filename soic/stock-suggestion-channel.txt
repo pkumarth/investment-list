@@ -1,3 +1,5 @@
+A margin of safety is achieved when securities are purchased at prices sufficiently below underlying value to allow for human error, bad luck, or extreme volatility in a complex, unpredictable and rapidly changing world. —Seth Klarman
+
 stock selection in 1 jan 2027:
 ------------------------------
 simply stocks(27 dec): arrow greentech , black buck , e2e network , finolex cables(telephone , internet and fibre cable) , rr kabel
