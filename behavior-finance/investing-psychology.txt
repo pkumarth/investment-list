@@ -15,3 +15,34 @@
 15. Mental Accounting
 16. Regret Aversion
 
+
+Summary Framework: Mitigating Behavioral Biases
+----------------------------------------------
+A. 
+Bias Category: Emotional (Loss, Regret, Endowment)
+Core Psychological Trap: Letting fear or attachment dictate exits and entries
+Practical Countermeasure: Automate investments (SIPs) and use pre-written exit rules
+B. 
+Bias Category: Cognitive (Anchoring, Recency, Availability)
+Core Psychological Trap: Overweighting irrelevant reference points or recent noise
+Practical Countermeasure: Value businesses on forward cash flows and base rates
+C. 
+Bias Category: Belief-Driven (Confirmation, Overconfidence, Narrative)
+Core Psychological Trap: Seeking validation and overestimating predictive skill
+Practical Countermeasure: Maintain an investment journal and actively write a "bear case"
+D. 
+Bias Category: Action-Driven (Disposition, Herd, Status Quo)
+Core Psychological Trap:Trading at the wrong times or failing to rebalance
+Practical Countermeasure: Set calendar-based rebalancing rules and track after-tax returns
+
+
+
+
+
+
+
+
+
+
+
+
