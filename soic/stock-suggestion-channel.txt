@@ -15,15 +15,24 @@ stock selection in 1 jan 2027:
 ------------------------------
 simply stocks(27 dec): arrow greentech , black buck , e2e network , finolex cables(telephone , internet and fibre cable) , rr kabel
 Pranay Phulkar(27dec): privi speciality , lg electronics
-Bastion Research(8 stock near breakout): Aeroflex ind , KMEW , Shivalik Bimetal ,sensora engg , Concord biotech , Galaxy surfactants , Fine Organic Industries, HEG Advanced , Neogen chem  , yasho chem ,Shivalik rasyan ,GMM pfaudler , Hle Glasscoat
-Big Bull investor: esds , e2e , black box ,Aeroflex ind, netweb , aether industry , zydus life , manipal payment
+Bastion Research(8 stock near breakout): Aeroflex ind , KMEW , Shivalik Bimetal ,sensora engg , Concord biotech , Galaxy surfactants , Fine Organic Industries, HEG Advanced , Neogen chem  , yasho chem ,Shivalik rasyan ,GMM pfaudler , Hle Glasscoat,rentomojo
+Big Bull investor: td power,esds , e2e , black box ,Aeroflex ind, netweb , aether industry , zydus life , manipal payment, cartrade , honsa,leap india, entero,
 precision eng: jyoti cnc ; mtar, unimech ,azad , indo-mim; unipart , shivalik bimetal,gala precision , digvi  tts,indo mim, sona blw, temsen, sundaram fastner; craftsman, carborundum
 Forging casting bearing(usa commerical): 1. truck: RK forging , mm forging ,happy forging 2. construction machine: steelcast ,unipart  3. farm equiment: happy forging menon
 Chem: Vishnu chem ,archean chem ,deepak nitrite ,srf  ,tanfac, navin, aether, acutaas, anupam, privi , gfl , neogen, hscl, graphite advanced , sudarshan, shivalik rasyan
 
+
+
 Capex live trigger:
 ------------------
-RDMO/CDMO capacity ramp-ups, fermentation/specialty APIs, and complex domestic/export formulations: gland/shaily,biocon, alivus, symbitic, viyash, shilpa,Piramal Pharma (midcap) ,Aarti Pharam , bajaj healthcare, Innova Captab and Concord Biotech (small-cap),  niche NGL Fine Chem; ajanta , alkem , glenmark, mankind, jagsonpal, natco, cipla,lupin , aurobindo,de reddy
+RDMO/CDMO capacity ramp-ups, fermentation/specialty APIs, and complex domestic/export formulations: gland/shaily,biocon, alivus, symbitic, viyash, shilpa,Piramal Pharma (midcap) ,Aarti Pharam , bajaj healthcare, Innova Captab and Concord Biotech (small-cap),  niche NGL Fine Chem; ajanta , alkem , glenmark, mankind, jagsonpal, natco, cipla,lupin , aurobindo,de reddy,Indoco Remedies, stride ,parental company ,
 
+A. branded-export winners: Caplin Point Laboratories(~76% (LATAM-led)),Ajanta Pharma(~38–41% (Asia + Africa combined in FY26)),jb chem(40%) ,torrent
+B. US-Europe focussed : Supriya, Glenmark Pharmaceuticals(RCIS, LATAM, MEA, and APAC),Cipla(APIs	Africa ~15% (India & US dominate)),Ipca Laboratories(),Dr. Reddy's Laboratories(Russia/CIS & EM meaningful, US/India larger — Below 40%),Hetero / Granules-style API & EM exporters(),Sun, ajanta, lupin,zydus ,aurobindo ,cipla ,lupin
+C. Indian Branded Player: Mankind Pharma(100% India),Alkem Laboratories(100% India),Torrent Pharmaceuticals(43% india , 57% export),Abbott India(100%),Jagsonpal, rpg lifescience ,fdc , beta dugs , aarti drugs , beta drugs etc 
+D. India Branded + US Generic Both: Glenmark(40% india , 60% export), cipla(42% india , 58% export),Sun(33% india , 67% export) ,Zydus Lifesciences(33% india , 67% export),Lupin(33% india , 67% export),
+E. Only Regulated Market Exporter: Supriya Lifescience , Aurobindo , Dr. Reddy's Laboratories(17% india , 83% export)
+==========================================core portfolio===============================
+divis , apollo hospital , 
 
 
