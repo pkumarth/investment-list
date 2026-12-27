@@ -4,7 +4,7 @@ Track These Changes for J Curve return:
 ---------------------------------------
 1. New Product or Segment
 2. Major Capex 
-3. Managment Change
+3. Managment Change: aster dm
 4. Demand Supply Mismatch
 5. Govt Policy 
 6. Corporate Action(JV/M&A)
