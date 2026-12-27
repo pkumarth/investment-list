@@ -1,5 +1,16 @@
 A margin of safety is achieved when securities are purchased at prices sufficiently below underlying value to allow for human error, bad luck, or extreme volatility in a complex, unpredictable and rapidly changing world. —Seth Klarman
 
+Track These Changes for J Curve return:
+---------------------------------------
+1. New Product or Segment
+2. Major Capex 
+3. Managment Change
+4. Demand Supply Mismatch
+5. Govt Policy 
+6. Corporate Action(JV/M&A)
+7. Demerger
+8. Integrated Player
+
 stock selection in 1 jan 2027:
 ------------------------------
 simply stocks(27 dec): arrow greentech , black buck , e2e network , finolex cables(telephone , internet and fibre cable) , rr kabel
