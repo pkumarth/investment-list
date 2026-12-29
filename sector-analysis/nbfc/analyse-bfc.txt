@@ -1,0 +1,122 @@
+A senior BFSI/NBFC equity analyst doesn't just read headline PAT growth or P/E—NBFCs are spread-and-risk businesses where P&L growth can easily mask balance-sheet decay.
+Every institutional analysis runs in two layers: first the Universal RoA Tree & Quality Filter, then the Segment-Specific Metrics tailored to each business model listed above.
+Layer 1: The Universal NBFC Check (Before Segment Deep-Dives)
+1. The RoA Tree (How Profits Are Actually Made)
+Analysts decompose profitability as a % of average assets (or AUM) so lenders of different sizes can be compared apples-to-apples:
+RoA = NIM + Other/Fee Income - Opex/AUM - Credit Cost - Tax
+
+RoE = RoA × Leverage (Assets / Equity)
+
+Golden Rule: Never buy high RoE driven solely by high leverage (e.g., >6x–7x for NBFCs) or unsustainable upfront fee/assignment income. Buy high RoA backed by pricing power, controlled opex, and repeatable credit costs.
+
+2. The 5 Non-Negotiable Quality Checks
+Slippage Ratio & Credit Cost vs. Write-offs: Headline GNPA can look clean because bad loans were written off or sold to an ARC. Always add back annual write-offs + net ARC transfers to measure true credit cost.
+
+Stage 2 + Stage 3 (Ind AS): Stage 3 (90+ DPD) is backward-looking. Stage 2 (31–90 DPD) tells you what is about to slip into NPA next quarter.
+
+Provision Coverage Ratio (PCR): Low NNPA means little if PCR is weak. Check PCR on Stage 3 and management overlay buffers.
+
+ALM & Liability Franchise: Compare weighted average tenor of assets vs. liabilities. Watch borrowing mix (bank term loans vs. NCDs vs. CP vs. securitization) and credit rating trajectory. Short-term CP funding long-term loans is a classic blow-up trigger.
+
+Off-Book / Direct Assignment (DA) Quality: Under Ind AS, selling loans via DA books upfront gain. Analysts strip out lumpy DA gains to check core NII growth.
+
+Layer 2: Segment-by-Segment Analyst Playbook
+1. Consumer & Diversified NBFCs
+(Bajaj Finance, Tata Capital, Piramal Finance, HDBFS, L&T Finance, Poonawalla Fincorp)
+Core Params: Cross-sell / repeat customer ratio, New-to-Credit (NTC) share, Bounce rate (presentation-to-clearance), Customer acquisition cost (CAC), Fee income as % of NII, and Vintage-wise delinquency curves (3M/6M/12M cohorts).
+
+What Separates Winners: High repeat-customer lending at low incremental CAC, plus granular risk limits (tight unsecured exposure caps).
+
+Red Flag: Rapid growth in small-ticket personal loans (<₹50k) or first-time digital borrowers paired with rising 1–30 DPD or flattening collection efficiency.
+
+2. Vehicle Finance NBFCs
+(Shriram Finance, Cholamandalam, M&M Financial, Sundaram Finance, IndoStar)
+Core Params: New vs. Used vehicle mix (used earns higher yields but carries steeper LGD), Repossession rate & auction loss (LGD), Freight rates / CV utilization / monsoon trend, OEM tie-up share, and Fixed vs. Floating book sensitivity (vehicle loans are mostly fixed-rate!).
+
+Cycle Rule: Watch CoB lag—when RBI rates rise, fixed-rate vehicle lenders suffer near-term NIM compression; when rates fall, their NIMs expand first.
+
+Red Flag: Rising repo stock on yard or stretching loan tenors beyond asset life to mask EMI stress.
+
+3. Gold & Secured Retail NBFCs
+(Muthoot Finance, Manappuram, IIFL Finance, Capri Global, Fedfina)
+Core Params: Gold tonnage growth (crucial—strips out gold price inflation!), AUM per branch (operating leverage), Loan-to-Value (LTV) & regulatory cap (75%), Interest-due vs. bullet repayment migration, and Auction recovery %.
+
+What Analysts Check: Split AUM growth into Volume (tonnage) + Price (gold rate). Pure price-driven growth reverses fast if gold corrects 10%–15%.
+
+Red Flag: 31–90 DPD spikes on peak-price-originated loans and delayed auctions that push effective LTV above collateral value.
+
+4. MSME / Small Business Secured NBFCs
+(Five-Star, SBFC, MAS Financial, UGRO Capital)
+Core Params: % Self-Occupied Residential Property (SORP) collateral, Average ticket size drift, Geographic concentration (single-state risk), Opex-to-AUM (high-touch branch underwriting is expensive), Cash-flow vs. collateral underwriting, and Collection efficiency (excl. prepayments).
+
+Healthy Threshold: LTV < 45%–50% on SORP, strong in-house legal/technical valuation, and low attrition among field officers (branch managers know borrowers personally).
+
+Red Flag: Moving sharply up-ticket (e.g., ₹3L → ₹15L+) to chase AUM growth—that shifts the risk profile into tougher SME competition with thinner yields.
+
+5. Supply Chain Finance (SCF) NBFCs
+(SG Finserve)
+Core Params: Anchor corporate credit quality (AAA/AA concentration), Single-anchor & top-5 anchor exposure %, Invoice aging / average churn days (60–90 days), Stop-supply / recourse agreements, and Dilution / dispute rate.
+
+Why It's Unique: With short churn (60–90 days), credit quality looks pristine until one anchor stalls—so concentration risk matters more than trailing GNPA.
+
+Red Flag: Evergreening / rollovers of overdue dealer invoices or expanding beyond top-rated corporate anchors into weak Tier-2 ecosystems.
+
+6. Structured Credit & Co-Lending NBFCs
+(Northern Arc Capital)
+Core Params: D2C vs. Wholesale/Placement mix, Originator partner health & top-10 partner concentration, First-Loss Default Guarantee (FLDG) / subordination buffers, Co-lending fee / spread stickiness, and AIF / asset management fee share.
+
+What Analysts Check: How quickly the book shifts from cyclical wholesale lending to granular D2C retail—and whether credit models catch stress in underlying MFI/MSME partners before headlines hit.
+
+Red Flag: Simultaneous stress across multiple small NBFC partners funded via wholesale lines.
+
+7. Microfinance NBFCs (NBFC-MFIs)
+(CreditAccess Grameen, Spandana, Satin, Arman, Muthoot Microfin, Fusion)
+Core Params: PAR 0+, PAR 30+, PAR 60+, PAR 90+ (not just GNPA!), Current collection efficiency (X-bucket), MFIN guardrail adherence (max lenders/borrower, debt cap), Avg loan/borrower & district concentration, CGFMU guarantee coverage %, and Field officer (LO) attrition & borrowers per LO.
+
+Cycle Rule: MFI is brutally cyclical. Analysts buy MFIs when X-bucket collection efficiency bottoms and turns up + credit cost peaks, not at peak RoE when valuations are 3x+ P/B.
+
+Red Flag: High >3-lender overlap, rapid rural-to-individual-loan pivots without bureau controls, or rising staff attrition in stress states.
+
+8. Affordable / Economic Housing Finance (AHFCs)
+(Aadhar, Aavas, Aptus, Home First, India Shelter)
+Core Params: Salaried vs. Self-Employed (informal) mix, Housing Loan vs. LAP mix (pure HL has lower LGD), Balance Transfer (BT-out) rate, 1+ DPD / Bounce rate, In-house sourcing vs. DSA connector share, and Self-construction vs. developer share.
+
+Why Analysts Love This Segment: Low LGD (borrowers rarely default on the home they live in), long compounding runway, and PMAY 2.0 tailwinds.
+
+Red Flag: BT-out creeping above 8%–10%, aggressive LAP pushing past 35%–40% of AUM, or loosening informal-income assessment to hit disbursement targets.
+
+9. Prime / Mainstream Housing Finance (HFCs)
+(LIC Housing, Bajaj Housing, PNB Housing, Sammaan Capital, Can Fin, Repco, GIC Housing)
+Core Params: Incremental spread (yield on new loans vs. incremental CoB), Developer / Wholesale / LRD mix, BT-out & prepayment rate, Repricing lag vs. bank EBLR loans, and P/B vs. RoE (prime HFCs compete directly with PSU/private banks on price).
+
+Competitive Reality: Because banks price prime home loans tightly on repo-linked EBLR, HFCs need AAA funding (lowest CoB)—like Bajaj Housing or LIC Housing—to survive with healthy margins.
+
+Red Flag: Growing developer/corporate loans to defend falling retail NIMs (the exact mistake that hurt legacy HFCs in 2018–20).
+
+10. Small Finance Banks (SFBs) & Regional / Old Private Banks
+(AU, Ujjivan, Equitas, Jana, ESAF, Suryoday, Capital, Utkarsh | TMB, CSB, DCB, South Indian Bank)
+Core Params: CASA % & Retail Term Deposit % (granular liability franchise!), Credit-to-Deposit (CD) ratio, Cost of Deposits (CoD) vs. Peers, Secured vs. Unsecured/MFI mix, Slippage Ratio & Restructured Book, PCR, Tier-1 / CET-1 Capital, and Universal Bank eligibility / transition roadmap (for SFBs).
+
+Why Liability Beats Assets Here: Unlike NBFCs, banks win on sticky, low-cost deposits. A bank growing loans at 22% with stagnant CASA and a >90% CD ratio hits a wall when deposits reprice upward.
+
+Red Flag: High bulk deposit reliance, elevated MFI exposure (>25%–30%), or sudden jump in credit cost during unsecured cycles.
+
+Layer 3: How Senior Analysts Value Them (Quick Reference)
+Because earnings can be swung by provisions, senior analysts primarily use Price-to-Book (P/B) anchored to sustainable RoE and Cost of Equity (CoE)—not P/E:
+Fair P/B ≈ (RoE - g)/(CoE - g)
+
+ Segment	Typical Valuation Lens	Why It Trades Higher or Lower
+Consumer / Diversified Leaders	Premium P/B + P/E	High RoA, granular cross-sell moat, low cyclicality
+Affordable HFCs	High P/B	Long growth runway, low LGD, 3%–6% RoA compounding
+Prime HFCs	Moderate / Value P/B	Bank competition caps spreads; pure CoB & ROE story
+Gold NBFCs	Moderate P/B (check cycle)	High RoA (4%–5%+), but sensitive to gold price swings
+Vehicle NBFCs	Mid-cycle P/B	Play on freight/rural cycle & rate-cut NIM tailwinds
+Microfinance (MFIs)	Normalized P/B	Deeply cyclical; trade cheap at trough, peak multiples before stress
+SFBs & Regional Banks	P/B vs. CASA + RoA	Re-rate sharply once secured mix >65%–70% and RoA sustains >1.8%–2%
+
+ Watch-Out for Common Retail Investor Mistakes
+Don't chase lowest P/B blindly: A 0.7x P/B lender earning 8% RoE with rising Stage-2 assets is a value trap, whereas a 3.5x P/B lender compounding book value at 20%+ per year can still outperform.
+
+Always adjust for equity dilution: If an NBFC raises a big QIP (e.g., for growth capital or cleanup), track BVPS & EPS accretion, not just total AUM growth.
+
+Compare QoQ trends, not just YoY: Asset quality inflections (both deterioration and turnaround) always show up first in QoQ bounce rates, X-bucket collections, and Stage-2 balances.
