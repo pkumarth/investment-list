@@ -1,1 +1,8 @@
+All five Markdown files have been created and are ready for download:
 
+ File Name	Size	Contents
+expensive-mind.md	~9.5 KB	The Expensive Mind Episodes 1 & 2 (System 1/System 2, five cognitive traps, Kahneman heuristics companion, stock market examples, and action protocol)
+heuristic.md	~8.4 KB	Unified playbook of all 10 cognitive heuristics (Signal vs. Noise, Watch the Loops, TSMC of Pharma, CUMI, Surface Area, The Divergence, Screaming Valuation, IF/ELSE Hungry Donkey, Intraday Volatility, and Exit Condition)
+valuation-framework.md	~5.3 KB	Master breakdown of Sajal Kapoor's 7 valuation frameworks, Bachem case study, 13-point CDMO Divergence checklist, Screaming Valuation vs. The Divergence comparison, and 5-gate valuation playbook
+praj.md	~5.0 KB	Sarkaar-Nirbhar vs. Atmanirbhar analysis of Praj Industries, risk/red-flag table, valuation temperament notes, cross-sector policy filter, and 4-question checklist
+grater-investor-writer.md	~8.6 KB	In-depth, mechanics-first breakdown of the book summaries, investor essays, podcasts, and YouTube talks (Taleb, Kahneman, Marks, Suleyman, Graham/Buffett/Munger, Thiel, and Keller) plus a 60-second master checklist
