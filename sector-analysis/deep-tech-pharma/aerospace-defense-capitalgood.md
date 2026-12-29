@@ -2,19 +2,23 @@
 
 # Capital Goods, Defence, Aerospace, Power T&D & Engineering Research Compendium
 
-> **Snapshot Date:** December 29, 2026 | **Primary Analytical Lens:** Sajal Kapoor (*Antifragile Thinking*) — *Falsification, Cash Conversion, Capacity → Capability → Economics, Order-Book Firmness, and Margin of Safety*
+> **Snapshot Date:** December 29, 2026 | **Primary Analytical Lens:** Sajal Kapoor (*Antifragile Thinking*) — *Falsification, Cash Conversion, Capacity → Capability → Economics, Trust Capital, Order-Book Firmness, and Margin of Safety*
 
 ---
 
 ## Table of Contents
 1. [Executive Summary & Sector Themes](#1-executive-summary--sector-themes)
-2. [Risk-Adjusted Ranking: Indian Defence & Aerospace (5 Stocks)](#2-risk-adjusted-ranking-indian-defence--aerospace-5-stocks)
+2. [Risk-Adjusted Ranking: Indian Defence & Aerospace (8 Stocks)](#2-risk-adjusted-ranking-indian-defence--aerospace-8-stocks)
 3. [Deep Dives: Defence, Aerospace & Precision Engineering](#3-deep-dives-defence-aerospace--precision-engineering)
    - [AXISCADES Technologies (`NSE: AXISCADES`)](#axiscades-technologies-nse-axiscades)
    - [INOX India (`NSE: INOXINDIA`)](#inox-india-nse-inoxindia)
    - [Sansera Engineering (`NSE: SANSERA`)](#sansera-engineering-nse-sansera)
    - [Unimech Aerospace (`NSE: UNIMECH`)](#unimech-aerospace-nse-unimech)
    - [MTAR Technologies (`NSE: MTARTECH`)](#mtar-technologies-nse-mtartech)
+   - [Azad Engineering (`NSE: AZAD`)](#azad-engineering-nse-azad)
+   - [PTC Industries (`NSE: PTCIL`)](#ptc-industries-nse-ptcil)
+   - [Dynamatic Technologies (`NSE: DYNAMATECH`)](#dynamatic-technologies-nse-dynamatech)
+   - [Trust-Capital Trio Side-by-Side: Azad vs. PTC vs. Dynamatic](#trust-capital-trio-side-by-side-azad-vs-ptc-vs-dynamatic)
    - [Precision Engineering Side-by-Side: Sansera vs. Unimech vs. MTAR](#precision-engineering-side-by-side-sansera-vs-unimech-vs-mtar)
    - [Aerospace Side-by-Side: INOX India vs. Sansera vs. Unimech](#aerospace-side-by-side-inox-india-vs-sansera-vs-unimech)
 4. [Pre-Engineered Buildings (PEB) & Industrial Structures](#4-pre-engineered-buildings-peb--industrial-structures)
@@ -42,29 +46,33 @@
 
 Across Indian capital goods, defence, aerospace, power T&D, bearings, and data-centre infrastructure, late December 2026 presents a sharp split:
 
-- **High-Multiple Quality & Backlog Plays (80x–167x P/E):** *MTAR Technologies, Unimech Aerospace, Hitachi Energy, INOX India, Sansera Engineering, CG Power, Shaily Engineering, Sona Comstar, Palantir.* Operational execution is strong, order books are at records, and balance sheets (except MTAR's customer concentration & Unimech's goodwill/dilution) are clean—**but valuation leaves thin cushion for routine delays.**
+- **High-Multiple Quality & "Trust Capital" Backlog Plays (80x–287x P/E):** *Sansera Engineering, INOX India, Unimech Aerospace, Azad Engineering, Dynamatic Technologies, MTAR Technologies, PTC Industries, Hitachi Energy, CG Power, Shaily Engineering, Sona Comstar, Palantir.* Operational moats, OEM qualifications, and order books are at records—**but valuation leaves thin cushion for routine delays, working-capital bloat, or dilution.** Notably, per Sajal Kapoor’s Dec 29, 2026 essay (*"Three Businesses. Three Cash Engines."*), none of the *"trust capital"* trio (`Azad`, `PTC`, `Dynamatic`) has yet built a mature, repeatable free-cash-flow engine.
 - **Cash-Backed Value & Contrarian Resets (14x–44x P/E):** *Interarch Building Solutions (19.4x), Techno Electric (20.4x), Anant Raj (24.4x), TARIL (26.6x), Schaeffler India (42.7x–43.9x), Newgen Software (14.6x), Tata Elxsi (31.8x–34.6x), Tech Mahindra (~31.4x).* Each offers a real margin of safety paired with a specific, testable proof condition (cash conversion, utilization, receivables, or H2 execution).
 - **Binary / Restructuring & Narrative-Heavy Bets:** *AXISCADES (continuing EBITDA < Int + D&A), Ather Energy (~17.8x P/S, 0.8% core op. margin), Carborundum Universal (~93x P/E, Q2 PAT −84%).*
 
 ---
 
-## 2. Risk-Adjusted Ranking: Indian Defence & Aerospace (5 Stocks)
+## 2. Risk-Adjusted Ranking: Indian Defence & Aerospace (8 Stocks)
 
-Evaluated as of **December 29, 2026** on **earnings quality, backlog firmness, balance-sheet safety, and valuation cushion**:
+Evaluated as of **December 29, 2026** on **earnings quality, cash conversion, backlog firmness, balance-sheet safety, and valuation cushion**:
 
-| Rank | Stock (`Ticker`) | Role & Aero/Def. Mix | Price / Mcap | Valuation *(P/E · P/B)* | ROCE / ROE | Backlog / Key Proof |
+| Rank | Stock (`Ticker`) | Role & Aero/Def. Mix | Price / Mcap | Valuation *(P/E · P/B)* | ROCE / ROE | Backlog / Key Proof & Cash Signal |
 |---|---|---|---|---|---|---|
-| **#1** | **Sansera Engineering** (`SANSERA`) | Forged/machined ADS · **14.9% Q2 rev** *(3x YoY)* | ₹5,349–5,393 · **₹33.4–33.7K Cr** | **80.4–92.7x** · **10.6x** | 14.0–14.7% / 10.3–11.2% | **₹5,870 Cr ADS backlog** *(5-yr)* · Safran win |
+| **#1** | **Sansera Engineering** (`SANSERA`) | Forged/machined ADS · **14.9% Q2 rev** *(3x YoY)* | ₹5,349–5,393 · **₹33.4–33.7K Cr** | **80.4–92.7x** · **10.6x** | 14.0–14.7% / 10.3–11.2% | **₹5,870 Cr ADS backlog** *(5-yr)* · Safran win · D/E 0.19x |
 | **#2** | **INOX India** (`INOXINDIA`) | Cryogenic space/LOX subcoolers · **~12% backlog** | ₹2,687 · **₹24,439 Cr** | **93.6x** · **~20.0x** | **33.5% / 26.1%** | **Zero debt** · ₹384 Cr cash · ₹2,268 Cr total book |
 | **#3** | **Unimech Aerospace** (`UNIMECH`) | Pure-play aero tooling **(67%)** + PCA **(33%)** | ₹1,922 · **₹9,784 Cr** | **111x** · **12.2x** | 11.2% / 8.3% *(Q2 ~20%)* | **~40% EBITDA** · ₹855 Cr book *(₹266 Cr firm POs)* |
-| **#4** | **MTAR Technologies** (`MTARTECH`) | Clean energy *(50–70%)*, nuclear, space, defence | ~₹7,170 · **₹22,058 Cr** | **166.8x** · **26.6x** | 15.0% / 13.0% | **+200% Q2 rev** · ₹5,977 Cr book · +₹350 Cr H1 CFO |
-| **#5** | **AXISCADES** (`AXISCADES`) | Defence *(50%+)*, XiDA, Cloud Wave aero | ₹1,713–1,715 · **₹7.3–7.3K Cr** | **~54x FY27E\*** · **9.7x** | 15.4% / 11.5% | Phase 1 divestment closed · **Q2 cont. loss** |
+| **#4** | **Azad Engineering** (`AZAD`) | Machined airfoils/blades · **81.5% Energy/O&G, 17% A&D** | ₹2,599 · **₹16,785 Cr** | **~122–131x** · **10.7x** | 11.9% / 9.09% | **>₹6,500 Cr book** · 37.9% EBITDA · **−₹691 Cr FY26 FCF** |
+| **#5** | **Dynamatic Tech** (`DYNAMATECH`) | Aerostructures **(47.8%)** + Hydraulics (70% tractor) | ~₹14,262–14,362 · **₹9,684 Cr** | **130x** · **10.9–11.0x** | 9.6% / 6.7–7.6% | **Only FCF+ (+₹29.4 Cr FY26)** · 12.3% OPM · **0.70x D/E** |
+| **#6** | **MTAR Technologies** (`MTARTECH`) | Clean energy *(50–70%)*, nuclear, space, defence | ~₹7,170 · **₹22,058 Cr** | **166.8x** · **26.6x** | 15.0% / 13.0% | **+200% Q2 rev** · ₹5,977 Cr book · **+₹350 Cr H1 CFO** |
+| **#7** | **PTC Industries** (`PTCIL`) | Ti/superalloy **melt-to-cast** · Aerolloy **+213% YoY** | ₹24,620–24,675 · **₹39.0–39.1K Cr** | **277–287x** · **23.5x** | 8.59% / 7.16% | Airbus/Safran/HAL wins · **H1 OCF −₹8.5 Cr** · ₹1,800 Cr QIP |
+| **#8** | **AXISCADES** (`AXISCADES`) | Defence *(50%+)*, XiDA, Cloud Wave aero | ₹1,713–1,715 · **₹7.3–7.3K Cr** | **~54x FY27E\*** · **9.7x** | 15.4% / 11.5% | Phase 1 divestment closed · **Q2 cont. loss** |
 
 *\*Note: AXISCADES' trailing P/E is distorted by its Akkodis divestment accounting; ~54x reflects management’s FY27 pro forma normalized PAT target (`₹135 Cr`).*
 
 ### Sector-Wide Watchpoints (Defence & Aerospace)
-- **Valuation Risk:** With 4 of 5 names trading at **80x–167x trailing P/E**, even a minor delay in OEM delivery schedules, export logistics, or order conversion can trigger **25%–40% drawdowns** without any structural break in demand.
-- **Ownership & Pledge Flags:** **MTAR** (`29.2%` promoter, `3.89%` pledged), **Sansera** (`29.0%` promoter, `0%` pledged), and **AXISCADES** (`44.8%`, `−13.2% QoQ`) all carry notably thinner insider ownership than **INOX India** (`74.7%`).
+- **Extreme Valuation Risk:** With **7 of 8 names trading at 80x–287x trailing P/E**, even a minor delay in OEM delivery schedules, export logistics, or order conversion can trigger **25%–40% drawdowns** without any structural break in demand.
+- **Working-Capital & Cash-Conversion Trap:** **Azad (`189` debtor days, −₹691 Cr FY26 FCF)** and **PTC (`166` debtor days, −₹8.5 Cr H1 OCF)** tie up heavy capital per rupee of revenue—turning ramp-up delays into immediate debt or dilution events.
+- **Ownership & Pledge Flags:** **MTAR** (`29.2%` promoter, `3.89%` pledged), **Sansera** (`29.0%` promoter, `0%` pledged), **Dynamatic** (`41.5%`, `0%` pledged), and **AXISCADES** (`44.8%`, `−13.2% QoQ`) carry thinner insider ownership than **INOX India** (`74.7%`), **PTC** (`56.46%`, `−3.26% QoQ`), and **Azad** (`55.84%`, `0%` pledge).
 
 ---
 
@@ -153,6 +161,61 @@ Reported continuing PAT sank to **−₹48.3 Cr** *(even while consolidated head
 - **Watchpoints & Red Flags:**
   - **Single-Customer Concentration:** **Bloom Energy drives ~50–70% of revenue and 60–65% of the order book** (~80% of the multi-year bull case) [S5][S13].
   - **Governance / Disclosure:** **Oct 30 revised investor deck** correcting revenue classification, order book, and FII shareholding errors [S12][S4]; promoter stake dipped to **29.23%** (−2.2 pts YoY; **3.89% pledged**) [S6].
+
+---
+
+### Azad Engineering (`NSE: AZAD`)
+**Essay References:** Heavily covered in Sajal Kapoor’s *Antifragile Thinking* across 2026 — *Trust Capital* (Jun 20), *Balance-Sheet Duration* (Aug 1), *Asset Beneath the Asset* (Aug 9), *Demand Faster Than Capacity* (Dec 8), and *Three Businesses. Three Cash Engines.* (Dec 29, 2026).
+
+> *"Divi's has a large working capital requirement but a mature, repeatable cash engine. Azad is carrying a fast-growing working capital requirement while its cash engine is still being built... The tanks are filling faster than the business is growing."* — **Sajal Kapoor, Dec 29, 2026**
+
+- **Capability & Trust Moat:** Over **1,700 qualified parts** across **45+ specialized processes**, **93% exports (FY26)**, and a **>₹6,500 Cr rolling contract book** ($400M+ Energy, $200M+ A&D, $100M+ Oil & Gas). Mix: **81.5% Energy/O&G, 17% A&D**. All **6 customer-dedicated plants** (Mitsubishi, GE Vernova, Siemens Energy, Baker Hughes) are commissioned, targeting a **₹1,300+ Cr run-rate by end-FY28**. Rolls-Royce production revenue won't arrive until **FY28**.
+- **Q2 FY27 Results:** Revenue **₹190.9 Cr (+31.1% YoY)** · Operating margin **37.9%** (`₹72.3 Cr` EBITDA) · PAT **₹30.9 Cr (−5.7% YoY)** as **interest cost jumped +85.4% (`₹12.44 Cr`)** and depreciation doubled.
+- **Cash-Engine Warning:** Historical `OCF/EBITDA` has swung wildly (**43%, 41%, −1%, 7%, 44%, −31%** vs. Divi's 66%–124%). In FY26, **operating cash flow was −₹119 Cr** and **capex was ₹572 Cr** (**−₹691 Cr FY26 FCF**). **Inventory surged +74% YoY** (`₹188 Cr → ₹327 Cr`; H1 ₹425 Cr), with **189 debtor days**.
+- **Valuation & Balance Sheet (Dec 29, 2026):** **₹2,599** (−17% off high; 52W `₹1,359–₹3,128`) · Mcap **₹16,785 Cr** · **~122x–131x TTM P/E** (Dec 24: 131.2x) · **10.7x P/B** (BV ₹247) · **ROCE 11.9% / ROE 9.09%** · **D/E 0.35x** · **Promoter 55.84%** (`0%` pledge).
+- **What to Watch:** Retreat in inventory/debtor days (`159–189`) and sustained positive `OCF/EBITDA` once the 6 dedicated plants reach steady throughput.
+
+---
+
+### PTC Industries (`NSE: PTCIL`)
+**Essay Reference:** No dedicated public *Antifragile Thinking* essay indexed; evaluated through Kapoor’s four core filters: **qualification moat, cash conversion, balance-sheet dilution risk, and price-to-proof**.
+
+- **Capability & Materials Moat:** Arguably India’s hardest-to-replicate upstream aerospace **materials** asset — **5,000 TPA EBCHR titanium recycling/melting furnace**, integrated melt-to-cast via **Aerolloy** (**Q2 rev +213% YoY to ₹90.9 Cr at 47.1% EBITDA margin!**). Marquee customer wins: **Airbus** (Aug 2026: A320neo/A330neo/A350), **Safran LEAP**, **BrahMos**, and a **Dec 21 HAL qualification order**.
+- **Q2 & H1 FY27 Results:** Revenue **₹224.3 Cr (+80.0% YoY)** · Operating margin **26.7% incl. OI** (Aerolloy: 47.1%) · PAT **₹33.3 Cr (+83.5% YoY)**.
+- **Balance-Sheet Duration & Dilution Flags:** At **277x–287x TTM P/E (~60x sales, 23.5x book)**, perfection is priced in before cash proves out. **H1 FY27 OCF was −₹8.5 Cr** while **CWIP climbed to ₹460 Cr**; **Trac UK** margin collapsed to **3.8%** (from 8.5% Q1). Funded titanium expansion via **₹1,800 Cr Oct 2026 QIP (+12% shares issued YoY)** — trimming promoter stake **−3.26% QoQ**. Screener also flags **potential interest-cost capitalization**.
+- **Valuation & Balance Sheet (Dec 29, 2026):** **₹24,620–₹24,675** (−12% off high; 52W `₹14,499–₹27,951`) · Mcap **₹39,032–₹39,119 Cr** · **277x–287x TTM P/E** · **23.5x P/B** (BV ₹1,049) · **ROCE 8.59% / ROE 7.16%** · **166 debtor days** · **Promoter 56.46%** (`−3.26% QoQ`, `0.07%` pledge).
+- **What to Watch:** **Trac UK** rebounding toward 15–20% EBITDA and **Aerolloy** clearing **₹350+ Cr FY27 revenue with positive operating cash flow**.
+
+---
+
+### Dynamatic Technologies (`NSE: DYNAMATECH`)
+**Essay Reference:** Directly cited in Sajal Kapoor’s June 20, 2026 *Trust Capital* post — grouped with TransDigm, Lonza, Safran, Howmet, and Azad as a supplier OEMs **"quietly stop evaluating"**, receiving repeat mandates without re-competing from scratch. *(No standalone 2026 deep-dive indexed.)*
+
+- **Capability & Aero Scale:** Largest **actual aerospace revenue base** of the trust-capital trio (**47.8% mix = ₹775.6 Cr**), backed by **Tier-1 aerostructure supply** to Airbus, Boeing, Dassault, and Bell — plus **₹34.44 Cr in R&D** (unlike peers’ near-zero) and a **~70% Indian tractor hydraulic gear pump share**.
+- **Q2 & H1 FY27 Results:** Revenue **₹452.7 Cr (+15.4% YoY)** · Operating margin **12.29%** · PAT **₹22.5 Cr (+578.5% YoY)**. **H1 FY27 PAT (`₹43.3 Cr`)** already exceeded all of FY26. **Only FY26 FCF-positive company** among the three (**+₹29.4 Cr**).
+- **Fragility, Leverage & Governance Flags:** Thinner operating margins (**12.29%** vs. Azad's 37.9%), sluggish **5-year sales CAGR (`7.71%`)**, and highest debt (**0.70x D/E, ₹513 Cr net debt**). Carved out its zero-revenue UAV R&D unit into **Dynauton** (retaining 83.3%) and disclosed a **contained ransomware attack on Dec 9, 2026** (no operational disruption).
+- **Valuation & Balance Sheet (Dec 29, 2026):** **~₹14,262–₹14,362** (−7% off high; 52W `₹7,673–₹15,380`) · Mcap **₹9,684 Cr** · **130x TTM P/E** (Dec 21–24: 162–165x) · **10.9x–11.0x P/B** (BV ₹1,239) · **ROCE 9.6% / ROE 6.67%–7.57%** · **Promoter 41.50%** (`0%` pledge).
+- **What to Watch:** Net-debt reduction (`₹513 Cr`) as H2 aerospace deliveries accelerate, and operating margin lift beyond ~12.3%.
+
+---
+
+### Trust-Capital Trio Side-by-Side: Azad vs. PTC vs. Dynamatic
+
+| Metric (Consolidated) | Azad Engineering (`AZAD`) | PTC Industries (`PTCIL`) | Dynamatic Tech (`DYNAMATECH`) |
+|---|---|---|---|
+| **Share Price (Dec 29, 2026)** | **₹2,599** *(−17% off high)* | **₹24,620–₹24,675** *(−12% off high)* | **~₹14,262–₹14,362** *(−7% off high)* |
+| **52-Week Range** | ₹1,359–₹3,128 | ₹14,499–₹27,951 | ₹7,673–₹15,380 |
+| **Market Cap** | **₹16,785 Cr** | **₹39,032–₹39,119 Cr** | **₹9,684 Cr** |
+| **TTM P/E** | **~122x–131x** *(Dec 24: 131.2x)* | **277x–287x** | **130x** *(Dec 21–24: 162–165x)* |
+| **Price / Book (P/B)** | **10.7x** *(BV ₹247)* | **23.5x** *(BV ₹1,049)* | **10.9x–11.0x** *(BV ₹1,239)* |
+| **ROCE / ROE** | **11.9% / 9.09%** | **8.59% / 7.16%** | **9.6% / 6.67%–7.57%** |
+| **Q2 FY27 Revenue** | **₹190.9 Cr** *(+31.1% YoY)* | **₹224.3 Cr** *(+80.0% YoY)* | **₹452.7 Cr** *(+15.4% YoY)* |
+| **Q2 FY27 Operating Margin** | **37.9%** *(₹72.3 Cr EBITDA)* | **26.7% incl. OI** *(Aerolloy: 47.1%)* | **12.29%** |
+| **Q2 FY27 Net Profit** | **₹30.9 Cr** *(−5.7% YoY)* | **₹33.3 Cr** *(+83.5% YoY)* | **₹22.5 Cr** *(+578.5% YoY)* |
+| **Core Niche & Mix** | Machined airfoils/blades · **81.5% Energy/O&G, 17% A&D** | Ti/superalloy **melt-to-cast** · Aerolloy **+213% YoY** | Aerostructures (**47.8%**) + Hydraulics (70% tractor) |
+| **Free Cash Flow / Debt** | **FY26 FCF: −₹691 Cr** · **D/E 0.35x** | **H1 OCF: −₹8.5 Cr** · **₹1,800 Cr QIP** | **FY26 FCF: +₹29.4 Cr** · **D/E 0.70x** |
+| **Debtor Days** | **189 days** | **166 days** | Lower *(Hydraulics anchor)* |
+| **Promoter Holding (Pledge)** | **55.84%** *(0% pledge)* | **56.46%** *(−3.26% QoQ; 0.07% pledge)* | **41.50%** *(0% pledge)* |
 
 ---
 
@@ -353,7 +416,7 @@ Reported continuing PAT sank to **−₹48.3 Cr** *(even while consolidated head
 
 ## 9. Analytical Checklists & Valuation Sensitivity Framework
 
-### Multiple-Compression Sensitivity Matrix (For 80x–167x Compounders)
+### Multiple-Compression Sensitivity Matrix (For 80x–287x Compounders)
 
 $$
 \text{Implied Equity Return} = (1 + g)^n \times (1 - c) - 1
@@ -368,14 +431,15 @@ Where $g$ = annual EPS/revenue growth, $n$ = years, and $c$ = multiple compressi
 | **−50% Compression** (e.g., 100x → 50x) | **−14%** | +10% | +37% |
 | **−65% Compression** (e.g., 167x → 58x) | **−40%** | **−23%** | **−4%** |
 
-*Key lesson:* At 110x–167x trailing earnings, you must sustain 30%+ compounding **just to break even** if the multiple reverts toward a normal 50x–60x quality band.
+*Key lesson:* At 110x–287x trailing earnings, you must sustain 30%+ compounding **just to break even** if the multiple reverts toward a normal 50x–60x quality band.
 
-### Order-Book & Capex Hygiene Checklist
+### Order-Book, Working-Capital & Capex Hygiene Checklist
 1. Separate **firm POs** from **non-binding LTAs / award letters** (e.g., Unimech).
 2. Check **ex-mega-order / ex-one-off** growth (e.g., Hitachi ex-HVDC).
 3. Verify **organic vs. acquired** growth (e.g., AXISCADES Cloud Wave, Unimech Hobel).
-4. Audit **WC days + CFO/PAT + interest capitalization** (e.g., TARIL, Techno Electric, AXISCADES).
-5. Stress-test **single-customer concentration** (e.g., MTAR / Bloom Energy 50–70%).
+4. Audit **WC days + debtor days + CFO/PAT + interest capitalization** (e.g., Azad 189 debtor days / −₹691 Cr FY26 FCF, PTC 166 debtor days / interest capitalization flag, TARIL, Techno Electric, AXISCADES).
+5. Track **funding source & dilution** — verify growth is funded by internal accruals rather than repeated equity raises (e.g., PTC’s ₹1,800 Cr Oct 2026 QIP).
+6. Stress-test **single-customer concentration** (e.g., MTAR / Bloom Energy 50–70%).
 
 ---
 
@@ -393,4 +457,4 @@ Where $g$ = annual EPS/revenue growth, $n$ = years, and $c$ = multiple compressi
 - [Interarch Building Solutions Ltd Q2 FY2027 Concall Summary - StockScans](https://www.stockscans.in/company/NSE:INTERARCH/concall/q2-fy27)
 - [MTAR Technologies Q2FY27 Results: Net profit jumps 1,309% to ₹598 crore - ScanX](https://scanx.trade/stock-market-news/companies/mtar-technologies-receives-nclt-sanction-merger-two-subsidiaries/54818685)
 - [Mtar Technologies Q2 FY27 Results - ResultsIQ](https://resultsiq.in/c/MTARTECH/results/q2-fy27)
-- Additional references named in conversation: *Antifragile Thinking* essays on AXISCADES, INOX India, Ather Energy, Data Centres, KOEL, Intel, TARIL, Palantir; Screener.in, Finology, Univest, Equitypandit, and Q2 FY27 earnings filings (no direct URLs retained in session context).
+- Additional references named in conversation: *Antifragile Thinking* essays on Azad Engineering (*Trust Capital*, *Balance-Sheet Duration*, *Asset Beneath the Asset*, *Demand Faster Than Capacity*, *Three Businesses. Three Cash Engines.*), Dynamatic Technologies (*Trust Capital*), AXISCADES, INOX India, Ather Energy, Data Centres, KOEL, Intel, TARIL, Palantir; Screener.in, Finology, Univest, Equitypandit, and Q2 FY27 earnings filings (no direct URLs retained in session context).
